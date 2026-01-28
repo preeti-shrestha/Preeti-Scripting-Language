@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Function</title>
+</head>
+<body>
+    <p id="idmethod">ID Method</p>
+    <p class="classname">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eveniet blanditiis nobis possimus iusto fuga voluptatem, et velit minima dicta sequi! Repellendus ipsam nulla reprehenderit consequuntur! Asperiores cum aut eos dicta?</p>
+    <p class="classname">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eveniet blanditiis nobis possimus iusto fuga voluptatem, et velit minima dicta sequi! Repellendus ipsam nulla reprehenderit consequuntur! Asperiores cum aut eos dicta?</p>
+    <input type="text" name="Name">
+    <script>
+        function idMethod(){
+            document.getElementById('idmethod').innerHTML="THIS IS GET ELEMENT BY ID METHOD";
+        }
+        idMethod();
+        function classMethod(){
+            var classmethod=document.getElementsByClassName("classname");
+            var classlength=classMethod.length;
+            alert("Count:"+classlength);
+        }
+        classMethod();
+        function nameMethod(){
+            var namemethod=document.getElementsByName('Name');
+            namemethod[0].style.color="white";
+            namemethod[0].style.background="gray";
+        }
+        nameMethod();
+        function tagMethod(){
+            var tagname= document.getElementsByTagName('p');
+            tagname[0].style.background="lightgray";
+            tagname[1].style.background="gray";
+            tagname[1].style.color="white";
+        }
+        tagMethod();
+    </script>
+</body>
+</html>

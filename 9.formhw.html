@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Assignment</title>
+
+    <style type="text/css">
+        div{
+            margin: 5px;
+        }
+    </style>
+
+</head>
+<body>
+    
+    <form action="" onsubmit="return signUp()">
+        
+        <div>
+            <label for="name">Name</label>
+            <input type="text" name="name" id="name">
+            <span id="err_name"></span>
+        </div>
+        
+        <div>
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password">
+            <span id="err_password"></span>
+        </div>
+
+        <div>
+            <label for="confirmpassword">Confirm Password</label>
+            <input type="password" name="confirmpassword" id="confirmpassword">
+            <span id="err_cpassword"></span>
+        </div>
+        
+        <div>
+            <label for="phone">Phone</label>
+            <input type="text" name="phone" id="phone">
+            <span id="err_phone"></span>
+        </div>
+        
+        <div>
+            <label for="email">E-mail</label>
+            <input type="text" name="email" id="email">
+            <span id="err_email"></span>
+        </div>
+
+        <div>
+            <label for="dob">DOB</label>
+            <input type="text" name="year" id="year" placeholder="YYYY">
+            <span id="err_year"></span>
+            <input type="text" name="month" id="month" placeholder="MM">
+            <span id="err_month"></span>
+            <input type="text" name="day" id="day" placeholder="DD">
+            <span id="err_day"></span>
+        </div>
+
+        <div>
+            <label for="country">Country</label>
+            <select name="country" id="country">
+                <option value="country">Select Country</option>
+                <option value="country">Nepal</option>
+                <option value="country">India</option>
+                <option value="country">China</option>
+            </select>
+            <span id="err_country"></span>
+        </div>
+
+        <div>
+            <label for="gender">Gender</label>
+            <input type="radio" name="gender" id="male">
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="female">
+            <label for="female">Female</label>
+            <span id="err_gender"></span>
+        </div>
+
+        <div>
+            <label for="faculty">Faculty</label>
+            <input type="checkbox" name="faculty" id="BIM">
+            <label for="BIM">BIM</label>
+            <input type="checkbox" name="faculty" id="CSIT">
+            <label for="CSIT">CSIT</label>
+            <input type="checkbox" name="faculty" id="BSW">
+            <label for="BSW">BSW</label>
+            <span id="err_faculty"></span>
+        </div>
+
+        <div>
+            <input type="checkbox" name="tnc" id="tnc">
+            <label for="tnc">I accept Terms and Conditions</label>
+            <span id="err_tnc"></span>
+        </div>
+
+        <div>
+            <button id="signup" onclick="return signUp()">Sign Up</button>
+        </div>
+
+    </form>
+
+    <script src="js/9.formhw.js"></script>
+
+</body>
+</html>

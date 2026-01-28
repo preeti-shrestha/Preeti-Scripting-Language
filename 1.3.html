@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Running Clock</title>
+</head>
+<body>
+    <p id="clock"></p>
+    <script type="text/javascript">
+        function formattedDate(){
+            let date=new Date();
+            let month= date.getMonth();
+            if(month<10){
+                month='0'+month;
+            }
+            let dateno=date.getDate();
+            if(dateno<10){
+                dateno='0'+dateno;
+            }
+            let hour=date.getHours();
+            let am_pm='AM';
+            if(hour>12){
+                hour=hour-12;
+                am_pm='PM';
+            }
+            if(hour<10){
+                hour='0'+hour;
+            }
+            let minute=date.getMinutes();
+            if(minute<10){
+                minute='0'+minute;
+            }
+            let second=date.getSeconds();
+            if(second<10){
+                second='0'+second;
+            }
+            const day=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+            let dateformat=`${date.getFullYear()}-${month}-${dateno} ${hour}:${minute}:${second} ${am_pm} ${day[date.getDay()]}`;
+            document.getElementById('clock').innerHTML=dateformat;
+            setTimeout(formattedDate,1000);
+        }
+        formattedDate();
+    </script>
+</body>
+</html>
